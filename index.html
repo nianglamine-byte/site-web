@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lamine Niang | Projet AERL</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #1a2a44; /* Bleu pro */
+            --gold-color: #b8860b;    /* Or prestige */
+            --light-bg: #f4f7f6;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light-bg);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+        /* HEADER AVEC PHOTO */
+        header {
+            background: linear-gradient(rgba(26, 42, 68, 0.85), rgba(26, 42, 68, 0.85));
+            padding: 60px 0;
+            text-align: center;
+            color: var(--white);
+            .slogan-excellence {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #2c3e50;
+    border-bottom: 3px solid #3498db;
+    display: inline-block;
+    padding-bottom: 10px;
+    font-weight: 800;
+}
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid var(--gold-color);
+            margin-bottom: 20px;
+            object-fit: cover;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .badge {
+            background: var(--gold-color);
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        h1 { font-size: 2.5rem; text-transform: uppercase; letter-spacing: 2px; }
+        .tagline { font-size: 1.1rem; opacity: 0.9; }
+
+        /* ENGAGEMENTS (GRID) */
+        .projects { padding: 60px 0; }
+        .section-title { text-align: center; margin-bottom: 40px; color: var(--primary-color); }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            text-align: center;
+            border-bottom: 4px solid var(--gold-color);
+            transition: 0.3s;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+        .icon { font-size: 2.5rem; margin-bottom: 15px; display: block; }
+        .card h3 { color: var(--primary-color); margin-bottom: 10px; }
+
+        /* FOOTER & CONTACTS */
+        footer {
+            background: var(--primary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 40px;
+        }
+
+        .contact-box {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .btn-contact {
+            background: rgba(255,255,255,0.1);
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.3s;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .btn-contact:hover { background: var(--gold-color); border-color: var(--gold-color); }
+        .btn-contact i { font-size: 1.2rem; }
+
+        .footer-info { font-size: 0.9rem; opacity: 0.8; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <img src="c:\Users\hp\Downloads\WhatsApp Image 2026-04-24 at 11.45.28.jpeg" alt="Lamine Niang" class="profile-img">
+            <br>
+            <div class="badge">Candidat à la Présidence</div>
+            <h1>Lamine NIANG</h1>
+            <p class="tagline">Commission Pédagogique AERL : Le culte de L'excellence</p>
+        </div>
+    </header>
+
+    <section class="projects">
+        <div class="container">
+            <h2 class="section-title">Mes 3 Engagements Majeurs</h2>
+            <div class="grid">
+                <div class="card">
+                    <span class="icon">💻</span>
+                    <h3>Excellence Informatique</h3>
+                    <p>Renforcer les compétences techniques de chaque membre pour bâtir une base solide, essentielle pour notre avenir.</p>
+                </div>
+
+                <div class="card">
+                    <span class="icon">🌙</span>
+                    <h3>Cellule Islamique</h3>
+                    <p>Accompagner les membres dans leur cheminement spirituel pour un épanouissement personnel au sein de la communauté.</p>
+                </div>
+
+                <div class="card">
+                    <span class="icon">📚</span>
+                    <h3>Banque de Ressources</h3>
+                    <p>Garantir un accès fluide aux archives d'examens et devoirs pour toutes les filières afin de maximiser la réussite.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>Votre voix pour un avenir académique ambitieux.</p>
+            
+            <div class="contact-box">
+                <ul>
+            
+                    <li></li><a href="tel:+221764846921" class="btn-contact"><br></br>
+                        <i class="fa-solid fa-phone"></i> 76 484 69 21 
+                    </a></li>
+                    <li><a href="https://wa.me/221764846921" target="_blank" class="btn-contact"><br></br>
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp 
+                    </a></li>
+                </a>
+                <a href="https://www.facebook.com/lamine.niang.754918" target="_blank" class="btn-contact"><br></br>
+                    <i class="fa-brands fa-facebook"></i> Facebook 
+                </a>
+                </ul>
+            </div>
+
+            <div class="footer-info">
+                <strong>Lamine Niang</strong> - Étudiant en MIO Licence 2 | Projet de Présidence AERL 2026
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
